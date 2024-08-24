@@ -5,9 +5,14 @@
 - REMOVED Overweight Farming
 - REMOVED Overflowing Bars
 - REMOVED Nullscape
+- REMOVED Collective
+- REMOVED Humbling Bundle
+- REMOVED Quick Right Click
 - REMOVED Datapacks: Explorify and Dungeons and Taverns
 - Added EMI Schematicannon mod
 - Added Garnished Stone Automation
+- Added Tectonic
+- Added Portable Crafting
 - Space cubes can no longer be placed in the Ponder
 - Turned off EMI dev mode (oops)
 - Cleaned up log spam

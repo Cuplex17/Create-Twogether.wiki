@@ -1,6 +1,11 @@
-Changelog:
-v1.1.0
-- Updated Epic Terrain (will require a new world)
+# Changelog:
+## v1.1.0
+**REQUIRES NEW WORLD!!!**
+- REMOVED Epic Terrain
+- REMOVED Overweight Farming
+- REMOVED Overflowing Bars
+- REMOVED Nullscape
+- Added Epic Terrain Compatible
 - Added EMI Schematicannon mod
 - Added Garnished Stone Automation
 - Space cubes can no longer be placed in the Ponder

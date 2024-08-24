@@ -8,6 +8,7 @@
 - REMOVED Collective
 - REMOVED Humbling Bundle
 - REMOVED Quick Right Click
+- REMOVED Fast Items
 - REMOVED Datapacks: Explorify and Dungeons and Taverns
 
 =================

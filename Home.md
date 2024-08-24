@@ -5,7 +5,7 @@
 - REMOVED Overweight Farming
 - REMOVED Overflowing Bars
 - REMOVED Nullscape
-- Added Epic Terrain Compatible
+- REMOVED Datapacks: Explorify and Dungeons and Taverns
 - Added EMI Schematicannon mod
 - Added Garnished Stone Automation
 - Space cubes can no longer be placed in the Ponder

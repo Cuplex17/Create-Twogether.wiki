@@ -9,6 +9,8 @@
 - REMOVED Humbling Bundle
 - REMOVED Quick Right Click
 - REMOVED Fast Items
+- REMOVED Better Ping Display
+- REMOVED Blur
 - REMOVED Datapacks: Explorify and Dungeons and Taverns
 
 =================
@@ -22,6 +24,7 @@
 =================
 
 - Space cubes can no longer be placed in the Ponder
+- Turned on Compatibility Mode for Expanded Ecosphere
 - Turned off EMI dev mode (oops)
 - Cleaned up log spam
 - Updated mods

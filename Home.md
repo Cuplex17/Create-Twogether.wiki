@@ -17,7 +17,6 @@
 
 - Added EMI Schematicannon mod
 - Added Garnished Stone Automation
-- Added Tectonic
 - Added Portable Crafting
 - Added Create: Less Ticking
 

@@ -23,6 +23,7 @@
 =================
 
 - Space cubes can no longer be placed in the Ponder
+- Thorium processing updated
 - Turned on Compatibility Mode for Expanded Ecosphere
 - Turned off EMI dev mode (oops)
 - Cleaned up log spam

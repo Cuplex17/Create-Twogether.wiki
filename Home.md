@@ -1,4 +1,15 @@
 # Changelog:
+## v1.1.1
+**New world optional, update changes worldgen but not game-breaking**
+- ADDED Datapack: Remove Terralith Intro Message
+
+=================
+
+- (Deepslate) Tin ore from Create: Ironworks no longer generates
+- Disabled bronze tools from Create: Ironworks
+- Changed recipe for steel
+- Removed recipe for gunpowder from Create: Ironworks
+
 ## v1.1.0
 **REQUIRES NEW WORLD!!!**
 - REMOVED Epic Terrain

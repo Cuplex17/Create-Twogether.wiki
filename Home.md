@@ -5,6 +5,7 @@
 =================
 
 - Changed piglin barter drops. Removed unnecessary items and added new ones
+- Added several Sniffer Digging drops
 
 
 ## v1.1.1

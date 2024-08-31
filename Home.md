@@ -1,4 +1,12 @@
 # Changelog:
+## v1.1.2
+- ADDED EMI Loot
+
+=================
+
+- Changed piglin barter drops. Removed unnecessary items and added new ones
+
+
 ## v1.1.1
 **New world optional, update changes worldgen but not game-breaking**
 - ADDED Datapack: Remove Terralith Intro Message

@@ -1,11 +1,15 @@
 # Changelog:
 ## v1.1.2
 - ADDED EMI Loot
+- ADDED AlmostUnified (was actually in last version but forgot to list it)
 
 =================
 
 - Changed piglin barter drops. Removed unnecessary items and added new ones
 - Added several Sniffer Digging drops
+- Added cog (currency) to cat morning gifts
+- Added recipe for cog (currency) using emeralds and gold
+- Fixed recipe for shears, now they will yield vanilla shears instead of BetterNether ones
 
 
 ## v1.1.1

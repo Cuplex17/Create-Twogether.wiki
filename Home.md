@@ -13,7 +13,8 @@
 - Added cog (currency) to cat morning gifts
 - Added recipe for cog (currency) using emeralds and gold
 - Changed requirement for challenge 'Master Chef - Part 1', requiring STRIDER STEW instead of grilled strider
-- Fixed recipe for shears, now they will yield vanilla shears instead of BetterNether ones
+- Fixed recipes that use iron ingots yielding non-iron items i.e. iron ingots crafting cincinnasite shears instead of vanilla ones
+- Set default recipe for viewing steel ingot recipe in EMI to use coal dust instead of charcoal
 
 
 ## v1.1.1

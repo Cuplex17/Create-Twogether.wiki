@@ -1,6 +1,8 @@
 # Changelog:
 ## v1.1.2
 - Updated Fabric mod loader to 0.16.3
+- REMOVED Nether's Delight Refabricated
+- ADDED My Nether's Delight
 - ADDED EMI Loot
 - ADDED AlmostUnified (was actually in last version but forgot to list it)
 - Updated various mods
@@ -8,9 +10,9 @@
 =================
 
 - Changed piglin barter drops. Removed unnecessary items and added new ones
-- Added several Sniffer Digging drops
 - Added cog (currency) to cat morning gifts
 - Added recipe for cog (currency) using emeralds and gold
+- Changed requirement for challenge 'Master Chef - Part 1', requiring STRIDER STEW instead of grilled strider
 - Fixed recipe for shears, now they will yield vanilla shears instead of BetterNether ones
 
 

@@ -1,7 +1,9 @@
 # Changelog:
 ## v1.1.2
+- Updated Fabric mod loader to 0.16.3
 - ADDED EMI Loot
 - ADDED AlmostUnified (was actually in last version but forgot to list it)
+- Updated various mods
 
 =================
 

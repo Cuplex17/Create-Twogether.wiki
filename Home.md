@@ -1,6 +1,7 @@
 # Changelog:
 ## v1.1.3
 - Simplified scaffolding recipe (now only requires sticks and gives 4)
+- Bricks (block) recipes now yield 4 instead of 1
 
 ## v1.1.2
 - Updated Fabric mod loader to 0.16.3

@@ -1,5 +1,9 @@
 # Changelog:
 ## v1.1.3
+- REMOVED Diggus Maximus (no more vein mining)
+
+=================
+
 - Simplified scaffolding recipe (now only requires sticks and gives 4)
 - Bricks (block) recipes now yield 4 instead of 1
 

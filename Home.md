@@ -1,5 +1,6 @@
 # Changelog:
 ## v1.1.3
+- ADDED Online Detector
 - REMOVED Diggus Maximus (no more vein mining)
 - REMOVED Polymorph
 - REMOVED Log Begone

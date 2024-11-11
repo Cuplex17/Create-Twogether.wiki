@@ -1,6 +1,8 @@
 # Changelog:
 ## v1.1.3
 - ADDED Online Detector
+- ADDED Create: Enchantable Machinery
+- ADDED: Create: Trading Floor
 - REMOVED Diggus Maximus (no more vein mining)
 - REMOVED Polymorph
 - REMOVED Log Begone

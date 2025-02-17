@@ -1,4 +1,11 @@
 # Changelog:
+## v1.1.4
+# WILL NEED A NEW WORLD, SORRY!
+- REMOVED Create: Multitool (removed from modrinth)
+- REMOVED Create: Coggle (not being maintained)
+- REMOVED Create: Design and Decor (deprecated)
+- UPDATED All the mods
+
 ## v1.1.3
 - ADDED Online Detector
 - ADDED Create: Enchantable Machinery

@@ -4,7 +4,15 @@
 - REMOVED Create: Multitool (removed from modrinth)
 - REMOVED Create: Coggle (not being maintained)
 - REMOVED Create: Design and Decor (deprecated)
+- REMOVED Universal Graves (replaced with something else)
+- ADDED Keep Some Inventory
+- ADDED Trowel Mod
 - UPDATED All the mods
+
+=================================================================
+
+- FIXED wooden slab recipe conflict
+
 
 ## v1.1.3
 - ADDED Online Detector

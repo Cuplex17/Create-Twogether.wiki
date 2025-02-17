@@ -12,6 +12,7 @@
 =================================================================
 
 - FIXED wooden slab recipe conflict
+- REMOVED Trading Hall challenge
 
 
 ## v1.1.3

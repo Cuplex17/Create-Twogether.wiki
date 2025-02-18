@@ -1,5 +1,5 @@
 # Changelog:
-## v1.1.4
+## v1.2.1
 # WILL NEED A NEW WORLD, SORRY!
 - REMOVED Create: Multitool (removed from modrinth)
 - REMOVED Create: Coggle (not being maintained)
@@ -9,6 +9,7 @@
 - ADDED Keep Some Inventory
 - ADDED Trowel Mod
 - ADDED Gadgets Against Grind (and FTB Library)
+- ADDED You Shall Not Spawn
 - UPDATED All the mods
 
 =================================================================
@@ -17,6 +18,7 @@
 - ADDED magnetite into iron ingot smelting recipe
 - ADDED cracked versions of all nuts from the garnished mod to wandering trader stock
 - REMOVED Trading Hall challenge
+- DISABLED Spawning of Naga, Flying Skull and Jungle Skeleton from Better Nether
 
 
 ## v1.1.3

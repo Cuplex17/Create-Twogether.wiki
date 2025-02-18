@@ -5,6 +5,7 @@
 - REMOVED Create: Coggle (not being maintained)
 - REMOVED Create: Design and Decor (deprecated)
 - REMOVED Universal Graves (replaced with something else)
+- REMOVED Trading Post
 - ADDED Keep Some Inventory
 - ADDED Trowel Mod
 - ADDED Gadgets Against Grind (and FTB Library)

@@ -1,4 +1,11 @@
 # Changelog:
+## v1.2.2
+- CHANGED Create: Diesel Generators to newer fork (this shouldn't interfere with gameplay)
+
+=================================================================
+
+- ADDED diesel to train fuel list
+
 ## v1.2.1
 # WILL NEED A NEW WORLD, SORRY!
 - REMOVED Create: Multitool (removed from modrinth)

@@ -7,11 +7,13 @@
 - REMOVED Universal Graves (replaced with something else)
 - ADDED Keep Some Inventory
 - ADDED Trowel Mod
+- ADDED Gadgets Against Grind (and FTB Library)
 - UPDATED All the mods
 
 =================================================================
 
 - FIXED wooden slab recipe conflict
+- ADDED magnetite into iron ingot smelting recipe
 - REMOVED Trading Hall challenge
 
 

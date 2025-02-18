@@ -15,10 +15,12 @@
 =================================================================
 
 - FIXED wooden slab recipe conflict
+- FIXED molten bronze and molten steel recipes yielding nothing
+- CHANGED melting of ingots into liquid from regular mixer recipe to basing melting recipe
 - ADDED magnetite into iron ingot smelting recipe
 - ADDED cracked versions of all nuts from the garnished mod to wandering trader stock
 - REMOVED Trading Hall challenge
-- DISABLED Spawning of Naga, Flying Skull and Jungle Skeleton from Better Nether
+- DISABLED spawning of Naga, Flying Skull and Jungle Skeleton from Better Nether
 
 
 ## v1.1.3

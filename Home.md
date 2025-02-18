@@ -14,6 +14,7 @@
 
 - FIXED wooden slab recipe conflict
 - ADDED magnetite into iron ingot smelting recipe
+- ADDED cracked versions of all nuts from the garnished mod to wandering trader stock
 - REMOVED Trading Hall challenge
 
 

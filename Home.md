@@ -1,4 +1,9 @@
 # Changelog:
+## v1.2.3
+- CHANGED the delisting of bronze tools
+- CHANGED bronze is now easier to make (no superheating needed)
+
+
 ## v1.2.2
 - CHANGED Create: Diesel Generators to newer fork (this shouldn't interfere with gameplay)
 

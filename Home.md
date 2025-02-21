@@ -3,6 +3,7 @@
 - CHANGED the delisting of bronze tools
 - CHANGED bronze is now easier to make (no superheating needed)
 - CHANGED hearthstone durability: 64 -> 256; energised hearthstone durability: 256 -> 512
+- CHANGED block zapper recipe (a bit cheaper)
 
 
 ## v1.2.2

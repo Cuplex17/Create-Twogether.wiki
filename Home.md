@@ -5,7 +5,10 @@
 - CHANGED hearthstone durability: 64 -> 256; energised hearthstone durability: 256 -> 512
 - CHANGED block zapper recipe (a bit cheaper)
 - CHANGED jetpack recipe (much cheaper)
+- CHANGED lodestone recipe to match newer Minecraft versions
 - FIXED bronze tools recipe
+- FIXED recipes still using emeralds
+- FIXED create dreams & desires leather block recipe
 
 
 ## v1.2.2

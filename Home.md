@@ -1,6 +1,6 @@
 # Changelog:
 ## v1.3.1
-WORLD RESTART NOT NECESSARY BUT ENCOURAGED
+WORLD RESTART NOT NECESSARY BUT ENCOURAGED (USE WANDERING TRADER TO OBTAIN STUFF)
 - ADDED AE2 (NOTE: METEORITES DO NOT SPAWN, CRAFT MYSTERIOUS CUBE INSTEAD)
 - ADDED Let's Do: Vinery, NetherVinery, Compat & Fluids, Brewery, Herbal Brews
 - ADDED Polymorph & Polymorph Energistics
@@ -12,7 +12,7 @@ WORLD RESTART NOT NECESSARY BUT ENCOURAGED
 
 - FIXED Hot Chocolate (dreams and desires) recipe taking a long time
 - FIXED Librarians always trading same enchanted book
-- CHANGED Wandering trader rebalance
+- CHANGED Wandering trader rebalance: now mostly trades rare / biome specific items
 
 
 ## v1.2.4

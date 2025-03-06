@@ -6,7 +6,8 @@ WORLD RESTART NOT NECESSARY BUT ENCOURAGED (USE WANDERING TRADER TO OBTAIN STUFF
 - ADDED Polymorph & Polymorph Energistics
 - ADDED Freecam
 - ADDED Sophisticated Storage & Backpacks
-- REMOVED Tom's Simple Storage & Create: Storage Terminals 
+- REMOVED Tom's Simple Storage & Create: Storage Terminals
+- REMOVED Spacecube (causes many crashes) 
 
 =================================================================
 

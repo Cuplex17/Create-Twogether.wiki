@@ -10,6 +10,7 @@ WORLD RESTART NOT NECESSARY BUT ENCOURAGED (USE WANDERING TRADER TO OBTAIN STUFF
 - REMOVED Spacecube (causes many crashes) 
 - REMOVED ProbeJS (only for dev)
 - REMOVED Bartering Station
+- REMOVED Dynamic Surroundings
 
 =================================================================
 

@@ -1,4 +1,19 @@
 # Changelog:
+## v1.3.1
+WORLD RESTART NOT NECESSARY BUT ENCOURAGED
+- ADDED AE2 (NOTE: METEORITES DO NOT SPAWN, CRAFT MYSTERIOUS CUBE INSTEAD)
+- ADDED Let's Do: Vinery, NetherVinery, Compat & Fluids, Brewery, Herbal Brews
+- ADDED Polymorph & Polymorph Energistics
+- ADDED Freecam
+- ADDED Sophisticated Storage & Backpacks
+- REMOVED Tom's Simple Storage & Create: Storage Terminals 
+
+=================================================================
+
+- FIXED Hot Chocolate (dreams and desires) recipe taking a long time
+- FIXED Librarians always trading same enchanted book
+
+
 ## v1.2.4
 - ADDED treecapitator datapack
 

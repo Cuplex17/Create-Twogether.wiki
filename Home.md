@@ -8,6 +8,8 @@ WORLD RESTART NOT NECESSARY BUT ENCOURAGED (USE WANDERING TRADER TO OBTAIN STUFF
 - ADDED Sophisticated Storage & Backpacks
 - REMOVED Tom's Simple Storage & Create: Storage Terminals
 - REMOVED Spacecube (causes many crashes) 
+- REMOVED ProbeJS (only for dev)
+- REMOVED Bartering Station
 
 =================================================================
 

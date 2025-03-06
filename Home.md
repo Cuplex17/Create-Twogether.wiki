@@ -11,6 +11,7 @@ WORLD RESTART NOT NECESSARY BUT ENCOURAGED (USE WANDERING TRADER TO OBTAIN STUFF
 - REMOVED ProbeJS (only for dev)
 - REMOVED Bartering Station
 - REMOVED Dynamic Surroundings
+- REMOVED Create: Train Perspectives (induces nausea)
 
 =================================================================
 

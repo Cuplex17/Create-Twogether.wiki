@@ -12,6 +12,7 @@ WORLD RESTART NOT NECESSARY BUT ENCOURAGED
 
 - FIXED Hot Chocolate (dreams and desires) recipe taking a long time
 - FIXED Librarians always trading same enchanted book
+- CHANGED Wandering trader rebalance
 
 
 ## v1.2.4

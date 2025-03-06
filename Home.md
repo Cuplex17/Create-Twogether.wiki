@@ -13,6 +13,7 @@ WORLD RESTART NOT NECESSARY BUT ENCOURAGED (USE WANDERING TRADER TO OBTAIN STUFF
 - FIXED Hot Chocolate (dreams and desires) recipe taking a long time
 - FIXED Librarians always trading same enchanted book
 - CHANGED Wandering trader rebalance: now mostly trades rare / biome specific items
+- Deleted some unnecessary config files
 
 
 ## v1.2.4

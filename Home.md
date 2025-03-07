@@ -1,13 +1,16 @@
 # Changelog:
 ## v1.3.1
+# MAKE SURE TO BACK UP YOUR WORLD
 - ADDED Let's Do: Vinery, NetherVinery, Compat & Fluids, Brewery, Herbal Brews
 - ADDED Polymorph 
 - ADDED Sophisticated Storage & Backpacks
+- ADDED Storage Drawers
 - REMOVED Spacecube (causes many crashes) 
 - REMOVED ProbeJS (only for dev)
 - REMOVED Bartering Station
 - REMOVED Dynamic Surroundings
 - REMOVED Create: Train Perspectives (induces nausea)
+- REMOVED Extended Drawers (replaced with Storage Drawers)
 
 =================================================================
 

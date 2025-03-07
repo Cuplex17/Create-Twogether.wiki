@@ -18,7 +18,8 @@
 - FIXED Librarians always trading same enchanted book
 - CHANGED Wandering trader rebalance: now mostly trades rare / biome specific items
 - CHANGED Tom's Simple Storage recipes using datapack
-- Deleted some unnecessary config files
+- CHANGED Hot Chocolate (dreams and desires) name to Sweet Hot Chocolate
+- DELETED some unnecessary config files
 
 
 ## v1.2.4

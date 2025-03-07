@@ -1,12 +1,8 @@
 # Changelog:
 ## v1.3.1
-WORLD RESTART NOT NECESSARY BUT ENCOURAGED (USE WANDERING TRADER TO OBTAIN STUFF)
-- ADDED AE2 (NOTE: METEORITES DO NOT SPAWN, CRAFT MYSTERIOUS CUBE INSTEAD)
 - ADDED Let's Do: Vinery, NetherVinery, Compat & Fluids, Brewery, Herbal Brews
-- ADDED Polymorph & Polymorph Energistics
-- ADDED Freecam
+- ADDED Polymorph 
 - ADDED Sophisticated Storage & Backpacks
-- REMOVED Tom's Simple Storage & Create: Storage Terminals
 - REMOVED Spacecube (causes many crashes) 
 - REMOVED ProbeJS (only for dev)
 - REMOVED Bartering Station
@@ -18,6 +14,7 @@ WORLD RESTART NOT NECESSARY BUT ENCOURAGED (USE WANDERING TRADER TO OBTAIN STUFF
 - FIXED Hot Chocolate (dreams and desires) recipe taking a long time
 - FIXED Librarians always trading same enchanted book
 - CHANGED Wandering trader rebalance: now mostly trades rare / biome specific items
+- CHANGED Tom's Simple Storage recipes using datapack
 - Deleted some unnecessary config files
 
 

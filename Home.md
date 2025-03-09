@@ -1,4 +1,10 @@
 # Changelog:
+## v1.3.2
+- FIXED Missing recipes for sophisticated storage chests/barrels
+- ADDED Basin fermentation recipes for Let's Do: Brewery drinks
+- ADDED Rice trade to wandering trader
+- DISABLED Wandering Winemaker spawning
+
 ## v1.3.1
 # MAKE SURE TO BACK UP YOUR WORLD
 - ADDED Let's Do: Vinery, NetherVinery, Compat & Fluids, Brewery, Herbal Brews

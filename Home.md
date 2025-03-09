@@ -3,7 +3,9 @@
 - FIXED Missing recipes for sophisticated storage chests/barrels
 - ADDED Basin fermentation recipes for Let's Do: Brewery drinks
 - ADDED Rice trade to wandering trader
+- ADDED Sweet potato trade to wandering trader
 - DISABLED Wandering Winemaker spawning
+- REMOVED Inception backpack upgrade
 
 ## v1.3.1
 # MAKE SURE TO BACK UP YOUR WORLD

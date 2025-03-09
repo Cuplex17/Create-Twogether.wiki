@@ -6,6 +6,7 @@
 - ADDED Sweet potato trade to wandering trader
 - DISABLED Wandering Winemaker spawning
 - REMOVED Inception backpack upgrade
+- CHANGED Base sophisticated backpacks upgrade recipe
 
 ## v1.3.1
 # MAKE SURE TO BACK UP YOUR WORLD

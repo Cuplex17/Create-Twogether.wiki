@@ -3,6 +3,11 @@
 - ADDED Carpet and Carpet-Fixes
 - ADDED Blanket
 - ADDED Packet Fixer
+- ADDED Server Restart
+
+=================
+
+- FIXED barrel recipe using string instead of wood
 
 
 ## v1.3.2

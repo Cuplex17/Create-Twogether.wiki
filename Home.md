@@ -1,4 +1,10 @@
 # Changelog:
+## v1.3.3
+- ADDED Carpet and Carpet-Fixes
+- ADDED Blanket
+- ADDED Packet Fixer
+
+
 ## v1.3.2
 - FIXED Missing recipes for sophisticated storage chests/barrels
 - ADDED Basin fermentation recipes for Let's Do: Brewery drinks

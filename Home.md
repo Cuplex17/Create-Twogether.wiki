@@ -1,4 +1,8 @@
 # Changelog:
+## v1.3.4
+- REVERTED Memory Leak Fix to v1.1.2
+- UPDATED Mods
+
 ## v1.3.3
 - ADDED Carpet and Carpet-Fixes
 - ADDED Blanket

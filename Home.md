@@ -1,4 +1,17 @@
 # Changelog:
+## v1.3.5
+###DELETES TOM'S STORAGE
+- REMOVED Tom's Simple Storage and Contraption Terminals (created lag and a duplication bug)
+- REMOVED SERVER Restart (did not work)
+- ADDED Applied Energistics 2 and Addons
+- ADDED Create: Tramways
+
+============================
+
+- FIXED Piglin bartering not dropping items
+- DISABLED Sophisticated Storage controller (duplication bug)
+
+
 ## v1.3.4
 - REVERTED Memory Leak Fix to v1.1.2
 - UPDATED Mods

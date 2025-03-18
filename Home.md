@@ -1,4 +1,16 @@
 # Changelog:
+## v1.3.7
+- REMOVED LootJS (not needed)
+- REMOVED Patchouli Button (not essential)
+- ADDED Dawn of Time
+- ADDED XK's Decoration
+- ADDED Create: Train Utilities
+
+==================================================
+
+- ADDED compacting recipe for gypsum (arts and crafts)
+- CHANGED All autocannon ammunition fire will be tracers
+
 ## v1.3.6
 - REMOVED Create: Tramways (crashes on server start lol)
 

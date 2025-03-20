@@ -1,4 +1,11 @@
 # Changelog:
+## v1.3.8
+- REMOVED XK's Decoration (could not fix missing recipes)
+
+========================================================
+
+- FIXED broken recipe for brewing carrasconlabel whiskey in fermenting basin
+
 ## v1.3.7
 - REMOVED LootJS (not needed)
 - REMOVED Patchouli Button (not essential)

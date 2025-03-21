@@ -1,6 +1,7 @@
 # Changelog:
 ## v1.3.8
 - REMOVED XK's Decoration (could not fix missing recipes)
+- REMOVED Dawn of Time (broken block models)
 - ADDED Spark Profiler
 
 ========================================================

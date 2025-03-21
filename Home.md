@@ -1,10 +1,13 @@
 # Changelog:
 ## v1.3.8
 - REMOVED XK's Decoration (could not fix missing recipes)
+- ADDED Mythrais
+- ADDED Spark Profiler
 
 ========================================================
 
 - FIXED broken recipe for brewing carrasconlabel whiskey in fermenting basin
+- FIXED Broke patchouli book entries
 
 ## v1.3.7
 - REMOVED LootJS (not needed)

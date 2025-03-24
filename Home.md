@@ -1,4 +1,15 @@
 # Changelog:
+## v1.3.9
+- ADDED Create: Tramways (again, please don't crash)
+- ADDED Create: Deep Fried
+
+=======================================================
+
+- ADDED tooltips for frying items
+- ADDED recipe for tesla coil (charging items)
+- ADDED Create: Garnished to food EMI category
+- ADDED recipe for melting porkchops into frying oil
+
 ## v1.3.8
 - REMOVED XK's Decoration (could not fix missing recipes)
 - REMOVED Dawn of Time (broken block models)

@@ -1,4 +1,7 @@
 # Changelog:
+## v1.3.10
+- ADDED New profession: Foodie - buys all sorts of food
+
 ## v1.3.9
 - ADDED Create: Tramways (again, please don't crash)
 - ADDED Create: Deep Fried

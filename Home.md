@@ -1,6 +1,6 @@
 # Changelog:
 ## v1.3.10
-- ADDED New profession: Foodie - buys all sorts of food
+- ADDED New profession: Foodie - buys all sorts of food (workstation: white plate)
 - - Each trade level represents a menu section (snacks -> starter -> main -> dessert -> drinks)
 
 ## v1.3.9

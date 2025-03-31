@@ -2,6 +2,12 @@
 ## v1.3.10
 - ADDED New profession: Foodie - buys all sorts of food (workstation: white plate)
 - - Each trade level represents a menu section (snacks -> starter -> main -> dessert -> drinks)
+- ADDED recipes for dark cherry sapling and apple tree sapling
+- ADDED recipe for hops seeds
+- ADDED recipe to obtain sponge through haunting yellow wool
+- CHANGED modern lamp recipe to make 8 per craft
+- CHANGED halved all alcohol brewing times
+
 
 ## v1.3.9
 - ADDED Create: Tramways (again, please don't crash)
